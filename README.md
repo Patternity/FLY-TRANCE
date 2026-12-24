@@ -1,5 +1,7 @@
 # FLY-TRANCE
 
+<!-- site-description: A desktop prototype that plays Magenta RealTime 2 Small together with the authentic FlyWire CX512 connectome from LiquidAion: the music transformer is the instrument, and the connectome dynamics intervene in its internal activations. -->
+
 Рабочий настольный прототип: **Magenta RealTime 2 Small + настоящий FlyWire CX512 из LiquidAion**. Музыкальный трансформер служит инструментом, а динамика коннектома вмешивается в его внутренние активации. Приложение сохраняет основу LiquidAion Neural Observatory: анатомический мозг, активность нейронов и компактные панели управления.
 
 ## Быстрый запуск на Ubuntu 24.04
